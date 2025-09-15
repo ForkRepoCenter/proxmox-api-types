@@ -1,0 +1,4 @@
+The single pve-api-types crate from here was merged [0] into the common proxmox
+rust crate workspace, use that for any future development.
+
+[0]: https://git.proxmox.com/?p=proxmox.git;a=commitdiff;h=f78bb3ed134910e253172cb987fa9894f90ff0ca
